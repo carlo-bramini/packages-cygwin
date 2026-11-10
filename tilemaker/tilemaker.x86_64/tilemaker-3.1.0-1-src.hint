@@ -1,0 +1,11 @@
+category: Science Graphics
+build-depends: cygport libboost-devel liblua-devel libprotobuf-devel libsqlite3-devel libshp-devel rapidjson-devel
+sdesc: "Make OpenStreetMap vector tiles without the stack"
+ldesc: "tilemaker creates vector tiles (in Mapbox Vector Tile format)
+ from an .osm.pbf planet extract, as typically downloaded from providers
+ like Geofabrik. It aims to be 'stack-free': you need no database and there
+ is only one executable to install."
+skip:
+
+homepage: https://tilemaker.org/
+license: custom

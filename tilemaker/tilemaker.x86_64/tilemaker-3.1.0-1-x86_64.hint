@@ -1,0 +1,8 @@
+category: Science Graphics
+requires: cygwin libboost_filesystem libboost_program_options libgcc1 liblua5.4 libshp1 libsqlite3_0 libstdc++6
+sdesc: "Make OpenStreetMap vector tiles without the stack"
+ldesc: "tilemaker creates vector tiles (in Mapbox Vector Tile format)
+ from an .osm.pbf planet extract, as typically downloaded from providers
+ like Geofabrik. It aims to be 'stack-free': you need no database and there
+ is only one executable to install."
+
