@@ -1,0 +1,11 @@
+category: Libs
+build-depends: cygport 
+sdesc: "Light-weight C++ XML processing library"
+ldesc: "pugixml is a lightweight, fast, and easy-to-integrate C++ XML
+ processing library developed by Arseny Kapoulkine since 2006. It is
+ widely used in both open-source and proprietary projects where high
+ parsing speed and low memory overhead are critical."
+skip:
+
+homepage: http://pugixml.org/
+license: MIT

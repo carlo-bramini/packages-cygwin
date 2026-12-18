@@ -1,0 +1,7 @@
+category: Debug
+requires: cygwin-debuginfo
+external-source: pugixml
+sdesc: "Debug info for pugixml"
+ldesc: "This package contains files necessary for debugging the
+pugixml package with gdb."
+
