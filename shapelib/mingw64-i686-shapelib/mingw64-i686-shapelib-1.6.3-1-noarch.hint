@@ -1,0 +1,11 @@
+category: Devel
+requires: mingw64-i686-gcc-core pkg-config
+sdesc: "C API for reading and writing ESRI Shapefiles for Win32 toolchain"
+ldesc: "Shapelib is a lightweight, open-source C library
+ that provides a simple API for reading, writing, and updating
+ ESRI Shapefiles (.shp, .shx) along with their associated dBASE
+ attribute files (.dbf). Maintained under the OSGeo umbrella,
+ it enables developers to easily integrate geospatial vector data
+ handling into C and C++ applications without heavy external
+ dependencies."
+
