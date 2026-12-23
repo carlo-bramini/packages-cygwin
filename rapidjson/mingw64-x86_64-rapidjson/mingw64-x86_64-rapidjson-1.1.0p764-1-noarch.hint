@@ -1,0 +1,9 @@
+category: Devel
+requires: 
+sdesc: "Fast C++ JSON parser/generator for Win64 toolchain"
+ldesc: "RapidJSON is an open-source, high-performance JSON parser
+ and generator written in C++, developed by Tencent. Designed with a
+ strong focus on speed and low memory footprint, it is widely used in
+ performance-critical applications such as game engines, real-time
+ systems, and high-throughput backend services."
+
