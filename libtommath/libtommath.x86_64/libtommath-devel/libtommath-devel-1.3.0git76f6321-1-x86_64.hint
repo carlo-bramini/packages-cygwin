@@ -1,0 +1,8 @@
+category: Devel
+requires: libtommath pkg-config
+sdesc: "Routines for integer based number theoretic applications"
+ldesc: "LibTomMath is a free, open-source, portable multiple-precision
+ integer (MPI) library written entirely in C, designed for number-theoretic
+ and cryptographic applications."
+external-source: libtommath
+

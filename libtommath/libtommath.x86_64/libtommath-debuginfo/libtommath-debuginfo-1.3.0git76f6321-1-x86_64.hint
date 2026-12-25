@@ -1,0 +1,7 @@
+category: Debug
+requires: cygwin-debuginfo
+external-source: libtommath
+sdesc: "Debug info for libtommath"
+ldesc: "This package contains files necessary for debugging the
+libtommath package with gdb."
+

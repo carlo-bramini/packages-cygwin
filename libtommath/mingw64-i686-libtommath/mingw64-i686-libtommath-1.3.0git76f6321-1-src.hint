@@ -1,0 +1,10 @@
+category: Devel
+build-depends: cygport 
+sdesc: "Routines for integer based number theoretic applications for Win32 toolchain"
+ldesc: "LibTomMath is a free, open-source, portable multiple-precision
+ integer (MPI) library written entirely in C, designed for number-theoretic
+ and cryptographic applications."
+skip:
+
+homepage: https://www.libtom.net/LibTomMath/
+license: PublicDomain

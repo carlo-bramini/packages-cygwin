@@ -1,0 +1,7 @@
+category: Libs
+requires: cygwin libgcc1
+sdesc: "Routines for integer based number theoretic applications"
+ldesc: "LibTomMath is a free, open-source, portable multiple-precision
+ integer (MPI) library written entirely in C, designed for number-theoretic
+ and cryptographic applications."
+
